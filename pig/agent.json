@@ -1,0 +1,47 @@
+{
+  "id": "pig",
+  "name": "PiG",
+  "version": "0.9.0",
+  "description": "Go implementation of the Pi coding agent, driven over ACP by the pig-acp adapter. Community project, not Pi and not endorsed by Pi's authors.",
+  "repository": "https://github.com/MichaelKinsy/PiG",
+  "website": "https://pi-in-go.dev",
+  "authors": [
+    "Michael Kinsy"
+  ],
+  "license": "MIT",
+  "license_url": "https://github.com/MichaelKinsy/PiG/blob/main/LICENSE",
+  "distribution": {
+    "binary": {
+      "darwin-aarch64": {
+        "archive": "https://github.com/MichaelKinsy/PiG/releases/download/v0.9.0/pig-acp-0.9.0-darwin-arm64.tar.gz",
+        "cmd": "./pig-acp",
+        "sha256": "4ee9fa9098dafd7cd4dfe641afe1601f3c8bc68d5b3b9ed30c28daa323646116"
+      },
+      "darwin-x86_64": {
+        "archive": "https://github.com/MichaelKinsy/PiG/releases/download/v0.9.0/pig-acp-0.9.0-darwin-amd64.tar.gz",
+        "cmd": "./pig-acp",
+        "sha256": "e137f525d19129480b9aeb39b768a7a88ba6e9101f23078b7545d631e64ad31f"
+      },
+      "linux-aarch64": {
+        "archive": "https://github.com/MichaelKinsy/PiG/releases/download/v0.9.0/pig-acp-0.9.0-linux-arm64.tar.gz",
+        "cmd": "./pig-acp",
+        "sha256": "31a8c5b5e2828059abfd977ee44a5509ae3e339351e179d89d3dc3412cfce375"
+      },
+      "linux-x86_64": {
+        "archive": "https://github.com/MichaelKinsy/PiG/releases/download/v0.9.0/pig-acp-0.9.0-linux-amd64.tar.gz",
+        "cmd": "./pig-acp",
+        "sha256": "8b4c34b0657a094e8607559734b5ecff1f10ca9d61d75aa8c865d15cd7488ad2"
+      },
+      "windows-aarch64": {
+        "archive": "https://github.com/MichaelKinsy/PiG/releases/download/v0.9.0/pig-acp-0.9.0-windows-arm64.zip",
+        "cmd": "./pig-acp.exe",
+        "sha256": "baf2d604bf2690bb8acbba37747bfe89d1895444d08c6bf958b9ac9c74679fb6"
+      },
+      "windows-x86_64": {
+        "archive": "https://github.com/MichaelKinsy/PiG/releases/download/v0.9.0/pig-acp-0.9.0-windows-amd64.zip",
+        "cmd": "./pig-acp.exe",
+        "sha256": "8246ccdfb78c77309153a4de4b3973d8957329ce1146b71e135b42c901abd1a7"
+      }
+    }
+  }
+}
